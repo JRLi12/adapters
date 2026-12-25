@@ -213,7 +213,7 @@ The image installs `latex2sympy2==2.0.0`, `antlr4-python3-runtime==4.11.1` and `
 
 ## Authors & Contributions
 
-This adapter is developed and maintained by [Jerry](mailto:jerryli@vt.edu).
+This adapter is developed and maintained by [Jierui Li](mailto:jerryli@vt.edu).
 
 **Issues and Contributions:**
 - Submit issues and pull requests to [harbor-index/adapters](https://github.com/harbor-index/adapters)
