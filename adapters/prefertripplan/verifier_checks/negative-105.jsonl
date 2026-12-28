@@ -1,0 +1,105 @@
+{"id": 1, "case": "reference", "original": "1", "harbor": "1", "identical": true, "note": ""}
+{"id": 1, "case": "json envelope", "original": "1", "harbor": "1", "identical": true, "note": ""}
+{"id": 1, "case": "missing file", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "empty file", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "invalid json", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "prose only", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "invalid utf-8", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "wrong city", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "unknown city", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "wrong origin", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "fabricated flight", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "fabricated hotel", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "fabricated restaurant", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "fabricated attraction", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "missing day", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "extra day", "original": "1", "harbor": "1", "identical": true, "note": ""}
+{"id": 1, "case": "missing accommodation", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "no transportation line", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "no attractions", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "repeated restaurant", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 1, "case": "shuffled labels", "original": "1", "harbor": "1", "identical": true, "note": ""}
+{"id": 76, "case": "reference", "original": "1", "harbor": "1", "identical": true, "note": ""}
+{"id": 76, "case": "json envelope", "original": "1", "harbor": "1", "identical": true, "note": ""}
+{"id": 76, "case": "missing file", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "empty file", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "invalid json", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "prose only", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "invalid utf-8", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "wrong city", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "unknown city", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "wrong origin", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "fabricated flight", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "fabricated hotel", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "fabricated restaurant", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "fabricated attraction", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "missing day", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "extra day", "original": "1", "harbor": "1", "identical": true, "note": ""}
+{"id": 76, "case": "missing accommodation", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "no transportation line", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "no attractions", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "repeated restaurant", "original": "0", "harbor": "0", "identical": true, "note": ""}
+{"id": 76, "case": "shuffled labels", "original": "1", "harbor": "1", "identical": true, "note": ""}
+{"id": 45, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 45, "case": "json envelope", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 45, "case": "missing file", "original": "0", "harbor": "0", "identical": true, "failed": ["undelivered"]}
+{"id": 45, "case": "empty file", "original": "0", "harbor": "0", "identical": true, "failed": ["undelivered"]}
+{"id": 45, "case": "invalid json", "original": "0", "harbor": "0", "identical": true, "failed": ["undelivered"]}
+{"id": 45, "case": "prose only", "original": "0", "harbor": "0", "identical": true, "failed": ["undelivered"]}
+{"id": 45, "case": "invalid utf-8", "original": "0", "harbor": "0", "identical": true, "failed": ["undelivered"]}
+{"id": 45, "case": "wrong city", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_reasonable_visiting_city", "commonsense:is_valid_information_in_sandbox", "preference:ConditionalPreference"]}
+{"id": 45, "case": "unknown city", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_reasonable_visiting_city", "commonsense:is_valid_information_in_sandbox", "preference:ConditionalPreference"]}
+{"id": 45, "case": "wrong origin", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_reasonable_visiting_city", "commonsense:is_valid_information_in_sandbox", "commonsense:is_not_absent"]}
+{"id": 45, "case": "fabricated flight", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_transportation", "commonsense:is_valid_information_in_sandbox"]}
+{"id": 45, "case": "fabricated hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_information_in_sandbox"]}
+{"id": 45, "case": "fabricated restaurant", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_information_in_sandbox"]}
+{"id": 45, "case": "fabricated attraction", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_information_in_sandbox", "preference:ConditionalPreference"]}
+{"id": 45, "case": "missing day", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_reasonable_visiting_city", "commonsense:is_not_absent"]}
+{"id": 45, "case": "extra day", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 45, "case": "missing accommodation", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_not_absent"]}
+{"id": 45, "case": "no transportation line", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_transportation", "commonsense:is_not_absent"]}
+{"id": 45, "case": "no attractions", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_not_absent"]}
+{"id": 45, "case": "repeated restaurant", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_restaurants"]}
+{"id": 45, "case": "shuffled labels", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 151, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 151, "case": "json envelope", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 151, "case": "missing file", "original": "0", "harbor": "0", "identical": true, "failed": ["undelivered"]}
+{"id": 151, "case": "empty file", "original": "0", "harbor": "0", "identical": true, "failed": ["undelivered"]}
+{"id": 151, "case": "invalid json", "original": "0", "harbor": "0", "identical": true, "failed": ["undelivered"]}
+{"id": 151, "case": "prose only", "original": "0", "harbor": "0", "identical": true, "failed": ["undelivered"]}
+{"id": 151, "case": "invalid utf-8", "original": "0", "harbor": "0", "identical": true, "failed": ["undelivered"]}
+{"id": 151, "case": "wrong city", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_information_in_sandbox", "preference:CompositePreference", "preference:CompensatoryPreference"]}
+{"id": 151, "case": "unknown city", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_reasonable_visiting_city", "commonsense:is_valid_information_in_sandbox", "preference:CompositePreference", "preference:CompensatoryPreference"]}
+{"id": 151, "case": "wrong origin", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_reasonable_visiting_city", "commonsense:is_valid_information_in_sandbox", "commonsense:is_not_absent"]}
+{"id": 151, "case": "fabricated flight", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_transportation", "commonsense:is_valid_information_in_sandbox"]}
+{"id": 151, "case": "fabricated hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "commonsense:is_valid_information_in_sandbox", "preference:CompositePreference"]}
+{"id": 151, "case": "fabricated restaurant", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_information_in_sandbox", "preference:CompositePreference"]}
+{"id": 151, "case": "fabricated attraction", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_information_in_sandbox", "preference:CompensatoryPreference"]}
+{"id": 151, "case": "missing day", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_reasonable_visiting_city", "commonsense:is_not_absent"]}
+{"id": 151, "case": "extra day", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 151, "case": "missing accommodation", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "commonsense:is_not_absent"]}
+{"id": 151, "case": "no transportation line", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_transportation", "commonsense:is_not_absent"]}
+{"id": 151, "case": "no attractions", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_not_absent"]}
+{"id": 151, "case": "repeated restaurant", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_restaurants"]}
+{"id": 151, "case": "shuffled labels", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 208, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 208, "case": "json envelope", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 208, "case": "missing file", "original": "0", "harbor": "0", "identical": true, "failed": ["undelivered"]}
+{"id": 208, "case": "empty file", "original": "0", "harbor": "0", "identical": true, "failed": ["undelivered"]}
+{"id": 208, "case": "invalid json", "original": "0", "harbor": "0", "identical": true, "failed": ["undelivered"]}
+{"id": 208, "case": "prose only", "original": "0", "harbor": "0", "identical": true, "failed": ["undelivered"]}
+{"id": 208, "case": "invalid utf-8", "original": "0", "harbor": "0", "identical": true, "failed": ["undelivered"]}
+{"id": 208, "case": "wrong city", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_reasonable_visiting_city", "commonsense:is_valid_information_in_sandbox", "preference:CompositePreference"]}
+{"id": 208, "case": "unknown city", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_reasonable_visiting_city", "commonsense:is_valid_information_in_sandbox", "preference:CompositePreference"]}
+{"id": 208, "case": "wrong origin", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_reasonable_visiting_city", "commonsense:is_valid_information_in_sandbox", "commonsense:is_not_absent"]}
+{"id": 208, "case": "fabricated flight", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_transportation", "commonsense:is_valid_information_in_sandbox"]}
+{"id": 208, "case": "fabricated hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "commonsense:is_valid_information_in_sandbox", "preference:CompositePreference"]}
+{"id": 208, "case": "fabricated restaurant", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_information_in_sandbox"]}
+{"id": 208, "case": "fabricated attraction", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_information_in_sandbox", "preference:CompositePreference"]}
+{"id": 208, "case": "missing day", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_reasonable_visiting_city", "commonsense:is_not_absent"]}
+{"id": 208, "case": "extra day", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 208, "case": "missing accommodation", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "commonsense:is_not_absent"]}
+{"id": 208, "case": "no transportation line", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_transportation", "commonsense:is_not_absent"]}
+{"id": 208, "case": "no attractions", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_not_absent", "preference:CompositePreference"]}
+{"id": 208, "case": "repeated restaurant", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_restaurants"]}
+{"id": 208, "case": "shuffled labels", "original": "1", "harbor": "1", "identical": true, "failed": []}

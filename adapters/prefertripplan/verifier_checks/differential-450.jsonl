@@ -1,0 +1,450 @@
+{"id": 1, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 1, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 2, "case": "reference", "original": "0", "harbor": "0", "identical": true, "failed": ["preference:TemporalPreference"]}
+{"id": 2, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost", "preference:TemporalPreference"]}
+{"id": 3, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 3, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:AtomicPreference"]}
+{"id": 4, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 4, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 5, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 5, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 6, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 6, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 7, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 7, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 8, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 8, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 9, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 9, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 10, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 10, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:ConditionalPreference"]}
+{"id": 11, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 11, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 12, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 12, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 13, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 13, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 14, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 14, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 15, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 15, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 16, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 16, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:CompensatoryPreference"]}
+{"id": 17, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 17, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 18, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 18, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 19, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 19, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 20, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 20, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 21, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 21, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 22, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 22, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 23, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 23, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 24, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 24, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 25, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 25, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 26, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 26, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:AtomicPreference"]}
+{"id": 27, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 27, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:NumericPreference"]}
+{"id": 28, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 28, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 29, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 29, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 30, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 30, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 31, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 31, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:CompositePreference"]}
+{"id": 32, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 32, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost", "preference:ConditionalPreference"]}
+{"id": 33, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 33, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 34, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 34, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:CompensatoryPreference"]}
+{"id": 35, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 35, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 36, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 36, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 37, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 37, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 38, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 38, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:LexicographicPreference"]}
+{"id": 39, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 39, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 40, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 40, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:NumericPreference"]}
+{"id": 41, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 41, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 42, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 42, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost", "preference:AtomicPreference"]}
+{"id": 43, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 43, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "commonsense:is_valid_information_in_sandbox"]}
+{"id": 44, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 44, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 45, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 45, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 46, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 46, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 47, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 47, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 48, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 48, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 49, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 49, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 50, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 50, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 51, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 51, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation"]}
+{"id": 52, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 52, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 53, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 53, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 54, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 54, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 55, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 55, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 56, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 56, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 57, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 57, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost", "preference:AtomicPreference"]}
+{"id": 58, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 58, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 59, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 59, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 60, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 60, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation"]}
+{"id": 61, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 61, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 62, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 62, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:LexicographicPreference"]}
+{"id": 63, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 63, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 64, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 64, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 65, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 65, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "preference:ScopedPreference"]}
+{"id": 66, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 66, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 67, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 67, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 68, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 68, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 69, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 69, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 70, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 70, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "preference:CompositePreference"]}
+{"id": 71, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 71, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 72, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 72, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 73, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 73, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 74, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 74, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:CompensatoryPreference"]}
+{"id": 75, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 75, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 76, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 76, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 77, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 77, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 78, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 78, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 79, "case": "reference", "original": "0", "harbor": "0", "identical": true, "failed": ["preference:AtomicPreference"]}
+{"id": 79, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost", "preference:AtomicPreference"]}
+{"id": 80, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 80, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "preference:NumericPreference"]}
+{"id": 81, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 81, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 82, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 82, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 83, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 83, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:AtomicPreference"]}
+{"id": 84, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 84, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 85, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 85, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation"]}
+{"id": 86, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 86, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:CompensatoryPreference"]}
+{"id": 87, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 87, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 88, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 88, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:AtomicPreference"]}
+{"id": 89, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 89, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:ConditionalPreference"]}
+{"id": 90, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 90, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 91, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 91, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_room_rule"]}
+{"id": 92, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 92, "case": "swap 0: costliest hotel", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 93, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 93, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type"]}
+{"id": 94, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 94, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 95, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 95, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 96, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 96, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost", "preference:AtomicPreference"]}
+{"id": 97, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 97, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 98, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 98, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 99, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 99, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation"]}
+{"id": 100, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 100, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 101, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 101, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "preference:NumericPreference"]}
+{"id": 102, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 102, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["preference:AtomicPreference"]}
+{"id": 103, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 103, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 104, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 104, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["preference:CompensatoryPreference"]}
+{"id": 105, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 105, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:CompensatoryPreference"]}
+{"id": 106, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 106, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation"]}
+{"id": 107, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 107, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_cost"]}
+{"id": 108, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 108, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation"]}
+{"id": 109, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 109, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 110, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 110, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 111, "case": "reference", "original": "0", "harbor": "0", "identical": true, "failed": ["preference:TemporalPreference"]}
+{"id": 111, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost", "preference:TemporalPreference"]}
+{"id": 112, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 112, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation"]}
+{"id": 113, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 113, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 114, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 114, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_cost"]}
+{"id": 115, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 115, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_cost"]}
+{"id": 116, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 116, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_cost"]}
+{"id": 117, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 117, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 118, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 118, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:AtomicPreference", "preference:ConditionalPreference"]}
+{"id": 119, "case": "reference", "original": "0", "harbor": "0", "identical": true, "failed": ["preference:TemporalPreference"]}
+{"id": 119, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:AtomicPreference", "preference:TemporalPreference"]}
+{"id": 120, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 120, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 121, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 121, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 122, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 122, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 123, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 123, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 124, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 124, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_room_rule", "hard:valid_cost"]}
+{"id": 125, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 125, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost", "preference:CompensatoryPreference"]}
+{"id": 126, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 126, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "commonsense:is_valid_information_in_sandbox"]}
+{"id": 127, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 127, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation"]}
+{"id": 128, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 128, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 129, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 129, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_room_type", "hard:valid_cost", "preference:AtomicPreference", "preference:ConditionalPreference"]}
+{"id": 130, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 130, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "commonsense:is_valid_information_in_sandbox", "preference:TemporalPreference"]}
+{"id": 131, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 131, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 132, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 132, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 133, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 133, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "commonsense:is_valid_information_in_sandbox"]}
+{"id": 134, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 134, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 135, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 135, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation"]}
+{"id": 136, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 136, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "preference:AtomicPreference", "preference:NumericPreference"]}
+{"id": 137, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 137, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 138, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 138, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_cost"]}
+{"id": 139, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 139, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 140, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 140, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 141, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 141, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:NumericPreference"]}
+{"id": 142, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 142, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 143, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 143, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:CompensatoryPreference"]}
+{"id": 144, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 144, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost", "preference:AtomicPreference", "preference:NumericPreference"]}
+{"id": 145, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 145, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "commonsense:is_valid_information_in_sandbox", "preference:LexicographicPreference"]}
+{"id": 146, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 146, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_cost"]}
+{"id": 147, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 147, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 148, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 148, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 149, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 149, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_cost"]}
+{"id": 150, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 150, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "preference:CompensatoryPreference"]}
+{"id": 151, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 151, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 152, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 152, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_room_rule", "hard:valid_cost"]}
+{"id": 153, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 153, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost", "preference:NumericPreference"]}
+{"id": 154, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 154, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_room_type", "hard:valid_cost"]}
+{"id": 155, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 155, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_cost", "preference:CompositePreference"]}
+{"id": 156, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 156, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost", "preference:CompositePreference", "preference:ConditionalPreference"]}
+{"id": 157, "case": "reference", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost", "preference:CompensatoryPreference"]}
+{"id": 157, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost", "preference:CompensatoryPreference"]}
+{"id": 158, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 158, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 159, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 159, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 160, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 160, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost", "preference:CompositePreference"]}
+{"id": 161, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 161, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 162, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 162, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_room_rule", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 163, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 163, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_room_type", "hard:valid_cost"]}
+{"id": 164, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 164, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 165, "case": "reference", "original": "0", "harbor": "0", "identical": true, "failed": ["preference:NumericPreference"]}
+{"id": 165, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 166, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 166, "case": "swap 0: costliest hotel", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 167, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 167, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation"]}
+{"id": 168, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 168, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 169, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 169, "case": "swap 0: costliest hotel", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 170, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 170, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_cost"]}
+{"id": 171, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 171, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost", "preference:CompositePreference"]}
+{"id": 172, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 172, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 173, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 173, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_room_rule", "hard:valid_cost", "preference:NumericPreference"]}
+{"id": 174, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 174, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 175, "case": "reference", "original": "0", "harbor": "0", "identical": true, "failed": ["preference:TemporalPreference"]}
+{"id": 175, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_room_type", "hard:valid_cost", "preference:TemporalPreference"]}
+{"id": 176, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 176, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_cost"]}
+{"id": 177, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 177, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_cost", "preference:ConditionalPreference"]}
+{"id": 178, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 178, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost", "preference:CompositePreference"]}
+{"id": 179, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 179, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_room_rule", "hard:valid_cost"]}
+{"id": 180, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 180, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 181, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 181, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_room_type", "hard:valid_cost"]}
+{"id": 182, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 182, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_room_type", "hard:valid_cost"]}
+{"id": 183, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 183, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 184, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 184, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_room_type", "hard:valid_cost", "preference:CompositePreference"]}
+{"id": 185, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 185, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_room_type", "hard:valid_cost", "preference:CompensatoryPreference"]}
+{"id": 186, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 186, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 187, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 187, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 188, "case": "reference", "original": "0", "harbor": "0", "identical": true, "failed": ["preference:CompositePreference"]}
+{"id": 188, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "preference:CompositePreference"]}
+{"id": 189, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 189, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule"]}
+{"id": 190, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 190, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_room_rule", "hard:valid_room_type", "hard:valid_cost", "preference:CompositePreference", "preference:NumericPreference"]}
+{"id": 191, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 191, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 192, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 192, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_cost"]}
+{"id": 193, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 193, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 194, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 194, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 195, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 195, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_room_type", "hard:valid_cost"]}
+{"id": 196, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 196, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 197, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 197, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:CompositePreference", "preference:NumericPreference"]}
+{"id": 198, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 198, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 199, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 199, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_room_type", "hard:valid_cost", "preference:NumericPreference"]}
+{"id": 200, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 200, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_room_rule", "hard:valid_cost"]}
+{"id": 201, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 201, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["hard:valid_cost"]}
+{"id": 202, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 202, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "preference:CompensatoryPreference"]}
+{"id": 203, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 203, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 204, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 204, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 205, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 205, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost", "preference:LexicographicPreference"]}
+{"id": 206, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 206, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 207, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 207, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost", "preference:NumericPreference"]}
+{"id": 208, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 208, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 209, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 209, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 210, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 210, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost", "preference:CompositePreference", "preference:TemporalPreference"]}
+{"id": 211, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 211, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 212, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 212, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 213, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 213, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 214, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 214, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 215, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 215, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost"]}
+{"id": 216, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 216, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_cost", "preference:CompensatoryPreference"]}
+{"id": 217, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 217, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 218, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 218, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "preference:NumericPreference"]}
+{"id": 219, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 219, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_room_type", "hard:valid_cost", "preference:CompositePreference"]}
+{"id": 220, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 220, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_type", "hard:valid_cost", "preference:ConditionalPreference"]}
+{"id": 221, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 221, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_cost"]}
+{"id": 222, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 222, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 223, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 223, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_cost"]}
+{"id": 224, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 224, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule", "hard:valid_room_type", "hard:valid_cost"]}
+{"id": 225, "case": "reference", "original": "1", "harbor": "1", "identical": true, "failed": []}
+{"id": 225, "case": "swap 0: costliest hotel", "original": "0", "harbor": "0", "identical": true, "failed": ["commonsense:is_valid_accommodation", "hard:valid_room_rule"]}

@@ -1,0 +1,3 @@
+checks failed by the original evaluator: {'hard:valid_cost': 193, 'commonsense:is_valid_accommodation': 170, 'hard:valid_room_type': 49, 'hard:valid_room_rule': 39, 'preference:AtomicPreference': 15, 'preference:NumericPreference': 15, 'preference:CompensatoryPreference': 14, 'preference:CompositePreference': 14, 'preference:TemporalPreference': 10, 'preference:ConditionalPreference': 8, 'commonsense:is_valid_information_in_sandbox': 5, 'preference:LexicographicPreference': 4, 'preference:ScopedPreference': 1}
+reward 1 on 220, reward 0 on 230
+450 plans compared, 0 differ

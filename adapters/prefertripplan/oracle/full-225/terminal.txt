@@ -1,0 +1,21 @@
+  225/225 Mean: 0.964 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:23:21 0:00:00
+tasks • oracle
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│    225 │          0 │ 0.964 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │   217 │
+│ 0.0    │     8 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 23m 35s
+Results written to jobs/oracle-225/result.json
+Inspect results by running `harbor view jobs`
+Share results by running `harbor upload jobs/oracle-225`
+

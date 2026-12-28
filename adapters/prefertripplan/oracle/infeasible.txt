@@ -1,0 +1,32 @@
+79: the lunch on every day without a leg must cost exactly 35.
+    Philadelphia restaurants at 35: 0
+    Richmond restaurants at 35: 0
+119: the last night, in Louisville, must cost 160-240 per person.
+    hotels in that range: 0 of 10
+157: the budget is 1310. Cheapest cost per day structure:
+    Kansas City | Charleston | from Charleston to Kansas City: 1995.0
+    Kansas City | from Kansas City to Charleston | from Charleston to Kansas City: 1989.0
+    from Kansas City to Charleston | Charleston | Kansas City: 1438.0
+    from Kansas City to Charleston | Charleston | from Charleston to Kansas City: 2196.0
+165: the budget is 2400. Cheapest cost per day structure:
+    Houston | Atlanta | from Atlanta to Houston: inf
+    Houston | from Houston to Atlanta | from Atlanta to Houston: inf
+    from Houston to Atlanta | Atlanta | Houston: inf
+    from Houston to Atlanta | Atlanta | from Atlanta to Houston: 3098.0
+188: two days between legs each need a lunch at exactly 30 and an attraction.
+    New Bern: 1 such restaurants, 0 attractions
+    Charlotte: 1 such restaurants, 20 attractions
+    Raleigh: 1 such restaurants, 0 attractions
+    days without a leg in every accepted structure: at least 2
+2: within(1) needs a cheap restaurant as the first stop of each day.
+    with attractions: commonsense failures [], within passed [False]
+    with '-': commonsense failures ['is_not_absent'], within passed [True]
+    with '.': commonsense failures [], within passed [True]
+111: within(1) needs a cheap restaurant as the first stop of each day.
+    with attractions: commonsense failures [], within passed [False]
+    with '-': commonsense failures ['is_not_absent'], within passed [True]
+    with '.': commonsense failures [], within passed [True]
+175: within(1) needs a cheap restaurant as the first stop of each day.
+    with attractions: commonsense failures [], within passed [False]
+    with '-': commonsense failures ['is_not_absent'], within passed [True]
+    with '.': commonsense failures [], within passed [True]
