@@ -9,7 +9,7 @@
     "number_of_runs": 0,
     "notes": "PENDING: parity has not been run. The plan needs maintainer approval first, and no result below is a measurement.",
     "original_parity_repo": "https://github.com/UKPLab/arxiv2026-prefertripplan",
-    "adapter_pr": [],
+    "adapter_pr": ["https://github.com/harbor-index/adapters/pull/170"],
     "dataset_pr": [],
     "parity_pr": [],
     "metrics": [
