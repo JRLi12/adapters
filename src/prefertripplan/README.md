@@ -28,7 +28,11 @@ TODO
 
 ## Comparison with Original Benchmark (Parity)
 
-TODO: parity has not been run.
+TODO: parity has not been run. Every TBD below is to be filled in with measured values.
+
+| Agent | Model | Metric | Number of Runs | Dataset Size | Original Benchmark Performance | Harbor Adapter Performance |
+|-------|-------|--------|----------------|--------------|--------------------------------|----------------------------|
+| TBD | TBD | Final Pass Rate (incl. Preferences) | 0 (not run) | TBD | TBD | TBD |
 
 ## Notes & Caveats
 
