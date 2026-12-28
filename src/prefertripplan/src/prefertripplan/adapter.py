@@ -88,7 +88,7 @@ class PreferTripPlanAdapter:
             skipped = [r["id"] for r in rows if str(r["id"]) in self.infeasible]
             if skipped:
                 logger.warning(
-                    "Skipping %d task(s) no plan can pass, see infeasible.json: %s "
+                    "Skipping %d task(s) without a valid passing plan, see infeasible.json: %s "
                     "(use --include-infeasible to generate them)",
                     len(skipped),
                     skipped,

@@ -1,7 +1,7 @@
 [
   {
     "adapter_name": "prefertripplan",
-    "adapter_builders": ["Jierui Li"],
+    "adapter_builders": ["Jierui Li (jerryli@vt.edu)"],
     "original_benchmark": [
       {
         "split": "test",
@@ -23,7 +23,7 @@
         "parity_matching_agents": null,
         "parity_unmatching_agents": null,
         "parity_costs": null,
-        "notes": "8 of the 225 rows are excluded because no plan can satisfy the original evaluator on them (ids 2, 79, 111, 119, 157, 165, 175, 188; reasons in infeasible.json, evidence from oracle/infeasible.py). --include-infeasible generates them. Parity has not been run yet; the planned sample is 6 tasks per level with a fixed seed."
+        "notes": "8 of the 225 rows are excluded because no plan made of real database entries passes the original evaluator on them (ids 2, 79, 111, 119, 157, 165, 175, 188; reasons in infeasible.json, evidence from oracle/infeasible.py). --include-infeasible generates them. Parity has not been run yet; the planned sample is 6 tasks per level with a fixed seed."
       }
     ]
   }
