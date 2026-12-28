@@ -1,0 +1,30 @@
+[
+  {
+    "adapter_name": "prefertripplan",
+    "adapter_builders": ["Jierui Li"],
+    "original_benchmark": [
+      {
+        "split": "test",
+        "size": 225,
+        "harness": "agent",
+        "supported_agents": ["agentic"],
+        "adaptable": true,
+        "notes": "75 rows per level (easy, medium, hard), 3, 5 or 7 days. Upstream also has a direct planner that gets the retrieved candidates in the prompt. A second split, test_large, has 1,000 rows and contains every test row; it is not adapted."
+      }
+    ],
+    "harbor_adapter": [
+      {
+        "split": "test",
+        "adapted_benchmark_size": 217,
+        "parity_benchmark_size": 18,
+        "parity_sampling_rate": 0.083,
+        "registry_benchmark_size": 217,
+        "added_agents": ["prefertripplan-agentic"],
+        "parity_matching_agents": null,
+        "parity_unmatching_agents": null,
+        "parity_costs": null,
+        "notes": "8 of the 225 rows are excluded because no plan can satisfy the original evaluator on them (ids 2, 79, 111, 119, 157, 165, 175, 188; reasons in infeasible.json, evidence from oracle/infeasible.py). --include-infeasible generates them. Parity has not been run yet; the planned sample is 6 tasks per level with a fixed seed."
+      }
+    ]
+  }
+]

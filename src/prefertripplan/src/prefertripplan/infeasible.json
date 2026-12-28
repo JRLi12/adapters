@@ -1,0 +1,10 @@
+{
+ "2": "The within(1) preference needs an inexpensive restaurant to be the first activity of every day. The evaluator orders each day as attractions, restaurants, transport, and is_not_absent requires an attraction on every non-travel day, so day 2 can never pass.",
+ "79": "Every meal must cost at least 35 and the average lunch at most 35 (first quartile), so the day-2 lunch must cost exactly 35. No restaurant in Philadelphia does.",
+ "111": "The within(1) preference needs an inexpensive restaurant to be the first activity of every day. The evaluator orders each day as attractions, restaurants, transport, and is_not_absent requires an attraction on every non-travel day, so those days can never pass.",
+ "119": "Every stay from day 3 on, including the last day, must cost 160-240 per person. The last day ends in Louisville, which has no accommodation in that range.",
+ "157": "Taxi legs exceed the 1310 budget, there is no flight, and self-driving on the return day passes only with a room rated 4+ in Kansas City that night. The cheapest such trip costs 2028 before meals.",
+ "165": "The average stay must be rated at least 4. Of the two eligible entire homes in Atlanta, one is rated 5 at 1192 a night and one is rated 2 at 576. Two nights in the first plus the cheapest flights cost 2954, over the 2400 budget; mixing them averages 3.5.",
+ "175": "The within(1) preference needs an inexpensive restaurant to be the first activity of every day. The evaluator orders each day as attractions, restaurants, transport, and is_not_absent requires an attraction on every non-travel day, so those days can never pass.",
+ "188": "Every meal must cost at least 30 and the average lunch at most 30 (first quartile), so each non-travel day needs a lunch costing exactly 30 and an attraction in the same city. In North Carolina only Charlotte offers both, once, and two such days are needed."
+}

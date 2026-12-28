@@ -1,0 +1,26 @@
+[
+  {
+    "adapter_name": "prefertripplan",
+    "agent": "prefertripplan-agentic@2cc9995",
+    "model": "to be confirmed",
+    "date": "pending",
+    "adapted_benchmark_size": 217,
+    "parity_benchmark_size": 18,
+    "number_of_runs": 0,
+    "notes": "PENDING: parity has not been run. The plan needs maintainer approval first, and no result below is a measurement.",
+    "original_parity_repo": "https://github.com/UKPLab/arxiv2026-prefertripplan",
+    "adapter_pr": [],
+    "dataset_pr": [],
+    "parity_pr": [],
+    "metrics": [
+      {
+        "benchmark_name": "PreferTripPlan",
+        "metric": "Final Pass Rate (incl. Preferences)",
+        "original": null,
+        "harbor": null,
+        "original_runs": [],
+        "harbor_runs": []
+      }
+    ]
+  }
+]
