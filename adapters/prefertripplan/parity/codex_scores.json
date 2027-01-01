@@ -1,0 +1,419 @@
+{
+ "1": [
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Final Pass Rate (incl. Preferences)",
+   "original": "5.56 ± 0.00",
+   "harbor": "5.56 ± 0.00",
+   "original_runs": [
+    5.555556,
+    5.555556,
+    5.555556
+   ],
+   "harbor_runs": [
+    5.555556,
+    5.555556,
+    5.555556
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Final Pass Rate",
+   "original": "5.56 ± 0.00",
+   "harbor": "5.56 ± 0.00",
+   "original_runs": [
+    5.555556,
+    5.555556,
+    5.555556
+   ],
+   "harbor_runs": [
+    5.555556,
+    5.555556,
+    5.555556
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Commonsense Constraint Macro Pass Rate",
+   "original": "5.56 ± 0.00",
+   "harbor": "5.56 ± 0.00",
+   "original_runs": [
+    5.555556,
+    5.555556,
+    5.555556
+   ],
+   "harbor_runs": [
+    5.555556,
+    5.555556,
+    5.555556
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Delivery Rate",
+   "original": "100.00 ± 0.00",
+   "harbor": "100.00 ± 0.00",
+   "original_runs": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "harbor_runs": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Commonsense Constraint Micro Pass Rate",
+   "original": "75.00 ± 1.06",
+   "harbor": "74.54 ± 0.23",
+   "original_runs": [
+    76.388889,
+    72.916667,
+    75.694444
+   ],
+   "harbor_runs": [
+    75.0,
+    74.305556,
+    74.305556
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Hard Constraint Micro Pass Rate",
+   "original": "73.02 ± 0.79",
+   "harbor": "57.14 ± 4.76",
+   "original_runs": [
+    73.809524,
+    73.809524,
+    71.428571
+   ],
+   "harbor_runs": [
+    61.904762,
+    61.904762,
+    47.619048
+   ],
+   "overlap": false
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Preference Constraint Micro Pass Rate",
+   "original": "95.56 ± 1.11",
+   "harbor": "95.56 ± 1.11",
+   "original_runs": [
+    96.666667,
+    96.666667,
+    93.333333
+   ],
+   "harbor_runs": [
+    93.333333,
+    96.666667,
+    96.666667
+   ],
+   "overlap": true
+  }
+ ],
+ "p1": [
+  20,
+  0.039375
+ ],
+ "2": [
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Final Pass Rate (incl. Preferences)",
+   "original": "7.41 ± 1.85",
+   "harbor": "5.56 ± 0.00",
+   "original_runs": [
+    11.111111,
+    5.555556,
+    5.555556
+   ],
+   "harbor_runs": [
+    5.555556,
+    5.555556,
+    5.555556
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Final Pass Rate",
+   "original": "7.41 ± 1.85",
+   "harbor": "5.56 ± 0.00",
+   "original_runs": [
+    11.111111,
+    5.555556,
+    5.555556
+   ],
+   "harbor_runs": [
+    5.555556,
+    5.555556,
+    5.555556
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Commonsense Constraint Macro Pass Rate",
+   "original": "7.41 ± 1.85",
+   "harbor": "5.56 ± 0.00",
+   "original_runs": [
+    11.111111,
+    5.555556,
+    5.555556
+   ],
+   "harbor_runs": [
+    5.555556,
+    5.555556,
+    5.555556
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Delivery Rate",
+   "original": "100.00 ± 0.00",
+   "harbor": "100.00 ± 0.00",
+   "original_runs": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "harbor_runs": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Commonsense Constraint Micro Pass Rate",
+   "original": "74.31 ± 1.45",
+   "harbor": "74.54 ± 0.83",
+   "original_runs": [
+    71.527778,
+    76.388889,
+    75.0
+   ],
+   "harbor_runs": [
+    75.694444,
+    72.916667,
+    75.0
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Hard Constraint Micro Pass Rate",
+   "original": "63.49 ± 7.05",
+   "harbor": "61.11 ± 2.10",
+   "original_runs": [
+    50.0,
+    66.666667,
+    73.809524
+   ],
+   "harbor_runs": [
+    57.142857,
+    64.285714,
+    61.904762
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Preference Constraint Micro Pass Rate",
+   "original": "96.67 ± 0.00",
+   "harbor": "96.67 ± 0.00",
+   "original_runs": [
+    96.666667,
+    96.666667,
+    96.666667
+   ],
+   "harbor_runs": [
+    96.666667,
+    96.666667,
+    96.666667
+   ],
+   "overlap": true
+  }
+ ],
+ "p2": [
+  3,
+  0.8105
+ ],
+ "all": [
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Final Pass Rate (incl. Preferences)",
+   "original": "6.48 ± 0.93",
+   "harbor": "5.56 ± 0.00",
+   "original_runs": [
+    5.555556,
+    5.555556,
+    5.555556,
+    11.111111,
+    5.555556,
+    5.555556
+   ],
+   "harbor_runs": [
+    5.555556,
+    5.555556,
+    5.555556,
+    5.555556,
+    5.555556,
+    5.555556
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Final Pass Rate",
+   "original": "6.48 ± 0.93",
+   "harbor": "5.56 ± 0.00",
+   "original_runs": [
+    5.555556,
+    5.555556,
+    5.555556,
+    11.111111,
+    5.555556,
+    5.555556
+   ],
+   "harbor_runs": [
+    5.555556,
+    5.555556,
+    5.555556,
+    5.555556,
+    5.555556,
+    5.555556
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Commonsense Constraint Macro Pass Rate",
+   "original": "6.48 ± 0.93",
+   "harbor": "5.56 ± 0.00",
+   "original_runs": [
+    5.555556,
+    5.555556,
+    5.555556,
+    11.111111,
+    5.555556,
+    5.555556
+   ],
+   "harbor_runs": [
+    5.555556,
+    5.555556,
+    5.555556,
+    5.555556,
+    5.555556,
+    5.555556
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Delivery Rate",
+   "original": "100.00 ± 0.00",
+   "harbor": "100.00 ± 0.00",
+   "original_runs": [
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0
+   ],
+   "harbor_runs": [
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Commonsense Constraint Micro Pass Rate",
+   "original": "74.65 ± 0.82",
+   "harbor": "74.54 ± 0.39",
+   "original_runs": [
+    76.388889,
+    72.916667,
+    75.694444,
+    71.527778,
+    76.388889,
+    75.0
+   ],
+   "harbor_runs": [
+    75.0,
+    74.305556,
+    74.305556,
+    75.694444,
+    72.916667,
+    75.0
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Hard Constraint Micro Pass Rate",
+   "original": "68.25 ± 3.82",
+   "harbor": "59.13 ± 2.49",
+   "original_runs": [
+    73.809524,
+    73.809524,
+    71.428571,
+    50.0,
+    66.666667,
+    73.809524
+   ],
+   "harbor_runs": [
+    61.904762,
+    61.904762,
+    47.619048,
+    57.142857,
+    64.285714,
+    61.904762
+   ],
+   "overlap": true
+  },
+  {
+   "benchmark_name": "PreferTripPlan",
+   "metric": "Preference Constraint Micro Pass Rate",
+   "original": "96.11 ± 0.56",
+   "harbor": "96.11 ± 0.56",
+   "original_runs": [
+    96.666667,
+    96.666667,
+    93.333333,
+    96.666667,
+    96.666667,
+    96.666667
+   ],
+   "harbor_runs": [
+    93.333333,
+    96.666667,
+    96.666667,
+    96.666667,
+    96.666667,
+    96.666667
+   ],
+   "overlap": true
+  }
+ ],
+ "pall": [
+  23,
+  0.08583732080475494
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "side": "original",
+ "run": 1,
+ "scores_percent": {
+  "Final Pass Rate (incl. Preferences)": 50.0,
+  "Final Pass Rate": 50.0,
+  "Commonsense Constraint Macro Pass Rate": 50.0,
+  "Delivery Rate": 100.0
+ },
+ "tasks": {
+  "18": {
+   "Final Pass Rate (incl. Preferences)": true,
+   "Final Pass Rate": true,
+   "Commonsense Constraint Macro Pass Rate": true,
+   "Delivery Rate": true
+  },
+  "21": {
+   "Final Pass Rate (incl. Preferences)": true,
+   "Final Pass Rate": true,
+   "Commonsense Constraint Macro Pass Rate": true,
+   "Delivery Rate": true
+  },
+  "32": {
+   "Final Pass Rate (incl. Preferences)": false,
+   "Final Pass Rate": false,
+   "Commonsense Constraint Macro Pass Rate": false,
+   "Delivery Rate": true
+  },
+  "34": {
+   "Final Pass Rate (incl. Preferences)": false,
+   "Final Pass Rate": false,
+   "Commonsense Constraint Macro Pass Rate": false,
+   "Delivery Rate": true
+  },
+  "52": {
+   "Final Pass Rate (incl. Preferences)": true,
+   "Final Pass Rate": true,
+   "Commonsense Constraint Macro Pass Rate": true,
+   "Delivery Rate": true
+  },
+  "57": {
+   "Final Pass Rate (incl. Preferences)": true,
+   "Final Pass Rate": true,
+   "Commonsense Constraint Macro Pass Rate": true,
+   "Delivery Rate": true
+  },
+  "84": {
+   "Final Pass Rate (incl. Preferences)": true,
+   "Final Pass Rate": true,
+   "Commonsense Constraint Macro Pass Rate": true,
+   "Delivery Rate": true
+  },
+  "90": {
+   "Final Pass Rate (incl. Preferences)": false,
+   "Final Pass Rate": false,
+   "Commonsense Constraint Macro Pass Rate": false,
+   "Delivery Rate": true
+  },
+  "110": {
+   "Final Pass Rate (incl. Preferences)": true,
+   "Final Pass Rate": true,
+   "Commonsense Constraint Macro Pass Rate": true,
+   "Delivery Rate": true
+  },
+  "115": {
+   "Final Pass Rate (incl. Preferences)": false,
+   "Final Pass Rate": false,
+   "Commonsense Constraint Macro Pass Rate": false,
+   "Delivery Rate": true
+  },
+  "135": {
+   "Final Pass Rate (incl. Preferences)": false,
+   "Final Pass Rate": false,
+   "Commonsense Constraint Macro Pass Rate": false,
+   "Delivery Rate": true
+  },
+  "138": {
+   "Final Pass Rate (incl. Preferences)": false,
+   "Final Pass Rate": false,
+   "Commonsense Constraint Macro Pass Rate": false,
+   "Delivery Rate": true
+  },
+  "155": {
+   "Final Pass Rate (incl. Preferences)": true,
+   "Final Pass Rate": true,
+   "Commonsense Constraint Macro Pass Rate": true,
+   "Delivery Rate": true
+  },
+  "163": {
+   "Final Pass Rate (incl. Preferences)": true,
+   "Final Pass Rate": true,
+   "Commonsense Constraint Macro Pass Rate": true,
+   "Delivery Rate": true
+  },
+  "187": {
+   "Final Pass Rate (incl. Preferences)": false,
+   "Final Pass Rate": false,
+   "Commonsense Constraint Macro Pass Rate": false,
+   "Delivery Rate": true
+  },
+  "190": {
+   "Final Pass Rate (incl. Preferences)": false,
+   "Final Pass Rate": false,
+   "Commonsense Constraint Macro Pass Rate": false,
+   "Delivery Rate": true
+  },
+  "214": {
+   "Final Pass Rate (incl. Preferences)": true,
+   "Final Pass Rate": true,
+   "Commonsense Constraint Macro Pass Rate": true,
+   "Delivery Rate": true
+  },
+  "215": {
+   "Final Pass Rate (incl. Preferences)": false,
+   "Final Pass Rate": false,
+   "Commonsense Constraint Macro Pass Rate": false,
+   "Delivery Rate": true
+  }
+ }
+}
