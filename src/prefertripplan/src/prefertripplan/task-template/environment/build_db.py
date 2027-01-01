@@ -3,10 +3,12 @@
 import csv
 import gzip
 import hashlib
+import http.client
 import io
 import shutil
 import sqlite3
 import sys
+import time
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -14,6 +16,7 @@ from pathlib import Path
 REVISION = "3f928cdf98da18a467fc055711da32a08e083c5c"
 SHA256 = "f518d3b8ccd368809a07c7f0f7f710da15190c599a993b1e7dba9cdd4e778bfe"
 FLIGHTS = "flights/clean_Flights_2025.csv"
+WAITS = (5, 15, 45, 90)  # seconds between attempts; Hugging Face answers 429 when busy
 # The archive also ships TravelPlanner task files with structured constraints; leave those out.
 KEEP = [
     "accommodations/clean_accommodations_2025.csv",
@@ -26,15 +29,16 @@ KEEP = [
 
 def download(endpoint: str) -> io.BytesIO:
     url = f"{endpoint.rstrip('/')}/datasets/UKPLab/PreferTripPlan/resolve/{REVISION}/database.zip"
-    for attempt in range(3):
+    for attempt, wait in enumerate((*WAITS, None), start=1):
         try:
             with urllib.request.urlopen(url, timeout=120) as response:
                 data = response.read()
             break
-        except OSError as error:
-            print(f"attempt {attempt + 1} failed: {error}", file=sys.stderr)
-    else:
-        sys.exit(f"could not download {url}")
+        except (OSError, http.client.HTTPException) as error:
+            print(f"attempt {attempt} failed: {error}", file=sys.stderr)
+            if wait is None:
+                sys.exit(f"could not download {url}")
+            time.sleep(wait)
     if hashlib.sha256(data).hexdigest() != SHA256:
         sys.exit("database.zip does not match the pinned sha256")
     return io.BytesIO(data)

@@ -2,6 +2,9 @@
 
 Reward is the benchmark's per-task "Final Pass Rate (incl. Preferences)": 1 when every
 commonsense constraint, every hard constraint and every stated preference passes, else 0.
+
+Only the plan can earn a 0. If the verifier itself fails (a file cannot be read or written, or
+memory runs out), it exits with an error and writes no reward, so the failure is not scored.
 """
 
 import csv
@@ -19,7 +22,7 @@ import pandas as pd
 
 TESTS = Path(__file__).resolve().parent
 UPSTREAM = TESTS / "upstream"
-DATABASE = Path("/opt/prefertripplan/database")
+DATABASE = Path("/opt/tripdb/database")
 PLAN = Path("/app/travel_plan.txt")
 LOGS = Path("/logs/verifier")
 METRIC = "Final Pass Rate (incl. Preferences)"
@@ -73,11 +76,17 @@ def load_evaluator(flights: pd.DataFrame):
     return evaluator, convert_plans
 
 
+class PlanTimeout(Exception):
+    """The plan took too long to evaluate. Not an OSError, unlike the built-in TimeoutError."""
+
+
 def on_timeout(signum, frame):
-    raise TimeoutError(f"evaluation took longer than {TIME_LIMIT_SEC} s")
+    raise PlanTimeout(f"evaluation took longer than {TIME_LIMIT_SEC} s")
 
 
 def main() -> None:
+    reward_file = LOGS / "reward.txt"
+    reward_file.unlink(missing_ok=True)
     row = json.loads((TESTS / "row.json").read_text(encoding="utf-8"))
     text, problem = read_plan(PLAN)
     # A failure up to here is an infrastructure error: exit without a reward.
@@ -99,14 +108,18 @@ def main() -> None:
             metrics=metrics,
             detail=json.loads(details.read_text()),
         )
-    except Exception:  # noqa: BLE001 - any upstream crash means the plan cannot pass
+    except (OSError, MemoryError):
+        raise  # the verifier's own failure says nothing about the plan
+    except Exception:  # noqa: BLE001 - any other upstream crash means the plan cannot pass
         # The evaluator itself choked on a malformed plan; that plan cannot pass.
         report["problem"] = traceback.format_exc()
-    signal.alarm(0)
+    finally:
+        signal.alarm(0)
     (LOGS / "report.json").write_text(
         json.dumps(report, indent=2, default=str), encoding="utf-8"
     )
-    (LOGS / "reward.txt").write_text(f"{report['reward']}\n")
+    # Last, so a reward exists only when everything before it worked.
+    reward_file.write_text(f"{report['reward']}\n")
     print(f"reward: {report['reward']}", report["problem"] or "")
 
 

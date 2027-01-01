@@ -10,6 +10,8 @@
 # Both sides use the upstream agent loop with the same model, endpoint and limits:
 #   PTP_WORK      working directory         PTP_MODEL     model name at the endpoint
 #   PTP_BASE_URL  OpenAI-compatible URL     PTP_API_KEY   key for it
+# Optional: PTP_MAX_TOKENS, PTP_REQUEST_TIMEOUT (upstream stops a task after 9 times this) and
+# PTP_AGENT_TIMEOUT_MULTIPLIER, which must keep Harbor's 1800 s limit above that.
 # Needs: harbor, openai, datasets, "pyarrow<22", numpy 1.26.4, pandas 2.2.3,
 # requests, tqdm, gradio.
 set -euo pipefail
@@ -39,6 +41,7 @@ original)
 harbor)
     PYTHONPATH=$here${PYTHONPATH:+:$PYTHONPATH} harbor run -p "$PTP_WORK/tasks" \
         -a ptp_agent:PreferTripPlanAgent -m "$PTP_MODEL" \
+        --agent-timeout-multiplier "${PTP_AGENT_TIMEOUT_MULTIPLIER:-1}" \
         -n "$workers" -o "$PTP_WORK/runs" --job-name "harbor-$run" -y
     ;;
 *) echo "side must be original or harbor" >&2; exit 1 ;;

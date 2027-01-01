@@ -2,4 +2,4 @@
 
 from pathlib import Path
 
-DB_DIR = Path("/opt/prefertripplan/database")
+DB_DIR = Path("/opt/tripdb/database")

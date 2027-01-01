@@ -17,7 +17,7 @@ from prefertripplan import upstream
 
 ASK = """
 import json, sys
-sys.path.insert(0, "/opt/prefertripplan")
+sys.path.insert(0, "/opt/tripdb")
 import tripdb
 for line in sys.stdin:
     name, args, kwargs = json.loads(line)
@@ -32,7 +32,7 @@ ls -d /tests /solution /logs/verifier 2>/dev/null
 find / -xdev -name '*ref_info*' -o -xdev -name 'travelplanner_test*' -o -xdev \
     -name 'evaluate_preferences*' -o -xdev -name 'hard_constraint*' -o -xdev \
     -name 'preferences.py' -o -xdev -name '*prefertripplan_test*'
-grep -rlE '{FORBIDDEN}' /opt/prefertripplan /app /usr/local/bin
+grep -rlE '{FORBIDDEN}' /opt/tripdb /app /usr/local/bin
 """
 
 

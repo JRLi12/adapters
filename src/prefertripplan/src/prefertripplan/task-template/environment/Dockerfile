@@ -6,11 +6,11 @@ RUN pip install --no-cache-dir numpy==1.26.4 pandas==2.2.3 requests==2.32.3 tqdm
 
 # Override with a mirror if huggingface.co is unreachable; the archive hash is checked either way.
 ARG HF_ENDPOINT=https://huggingface.co
-WORKDIR /opt/prefertripplan
+WORKDIR /opt/tripdb
 COPY build_db.py ./
 RUN python build_db.py "$HF_ENDPOINT" && rm build_db.py
 
 COPY _paths.py db_tools.py schemas.py tripdb.py ./
-RUN chmod +x tripdb.py && ln -s /opt/prefertripplan/tripdb.py /usr/local/bin/tripdb
+RUN chmod +x tripdb.py && ln -s /opt/tripdb/tripdb.py /usr/local/bin/tripdb
 
 WORKDIR /app

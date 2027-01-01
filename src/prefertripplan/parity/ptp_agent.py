@@ -46,7 +46,7 @@ TOOLS = (
 )
 IN_CONTAINER = """
 import json, sys
-sys.path.insert(0, "/opt/prefertripplan")
+sys.path.insert(0, "/opt/tripdb")
 import tripdb
 name, args, kwargs = json.loads(sys.argv[1])
 try:
@@ -61,7 +61,14 @@ warm = threading.Lock()
 
 
 def in_container(name: str):
+    local = getattr(db_tools, name)
+
     def call(*args, **kwargs):
+        # Only the agent's own tool calls act in the container. Upstream's internal checks look
+        # up the same database directly, as on the original side; sending those through the
+        # container too cost about 3 s each and used up the task's time limit.
+        if not getattr(task, "acting", False):
+            return local(*args, **kwargs)
         reply = task.call(json.dumps([name, args, kwargs]))
         if (
             "type" in reply
@@ -76,11 +83,26 @@ for tool in TOOLS:
     setattr(db_tools, tool, in_container(tool))
 
 
+def preload() -> None:
+    with warm:
+        db_tools.preload()
+        runtime.preload_oracle()
+
+
 def convert(text: str) -> list:
     try:
         return convert_plan_text(text, day_base=1)
     except Exception:  # noqa: BLE001 - as in run_agentic.main
         return []
+
+
+class Runner(runtime.Runner):
+    def _dispatch(self, tc) -> str:
+        task.acting = True
+        try:
+            return super()._dispatch(tc)
+        finally:
+            task.acting = False
 
 
 class PreferTripPlanAgent(BaseAgent):
@@ -92,7 +114,8 @@ class PreferTripPlanAgent(BaseAgent):
         return "2cc9995"  # upstream commit
 
     async def setup(self, environment: BaseEnvironment) -> None:
-        pass
+        # As in run_agentic.main: load every table before the episode's clock starts.
+        await asyncio.to_thread(preload)
 
     async def run(
         self, instruction: str, environment: BaseEnvironment, context: AgentContext
@@ -114,11 +137,23 @@ class PreferTripPlanAgent(BaseAgent):
                 raise RuntimeError(f"tool bridge failed: {result.stderr}")
             return json.loads(result.stdout)
 
+        broken: list[str] = []
+
         def call(request: str) -> dict:
-            return asyncio.run_coroutine_threadsafe(execute(request), loop).result()
+            try:
+                return asyncio.run_coroutine_threadsafe(execute(request), loop).result()
+            except Exception as error:
+                broken.append(f"{type(error).__name__}: {error}")
+                raise
 
         plan, trajectory = await asyncio.to_thread(self.episode, row, call)
         (self.logs_dir / "trajectory_upstream.json").write_text(trajectory.to_json())
+        if broken:
+            # Upstream shows the model a failed call and goes on. The episode is not valid then,
+            # so Harbor has to record an exception, which compare.py refuses.
+            raise RuntimeError(
+                f"{len(broken)} tool call(s) failed in the container: {broken[0]}"
+            )
         totals = trajectory.totals()
         context.n_input_tokens = totals["prompt_tokens"]
         context.n_output_tokens = totals["completion_tokens"]
@@ -135,8 +170,6 @@ class PreferTripPlanAgent(BaseAgent):
     def episode(self, row: dict, call) -> tuple:
         """One record, set up as in the upstream run_agentic.main."""
         task.call = call
-        with warm:
-            runtime.preload_oracle()
         # The parity row file has no loader artefacts, so upstream's date fix is not needed.
         agent_view, harness_view = record_view.project(row)
         budgets = runtime.Budgets(
@@ -150,7 +183,7 @@ class PreferTripPlanAgent(BaseAgent):
             request_timeout=budgets.request_timeout,
             max_attempts=budgets.api_max_attempts,
         )
-        runner = runtime.Runner(
+        runner = Runner(
             chat,
             agent_view,
             harness_view,
