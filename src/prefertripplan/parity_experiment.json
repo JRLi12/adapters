@@ -2,7 +2,7 @@
   {
     "adapter_name": "prefertripplan",
     "agent": "prefertripplan-agentic@2cc9995",
-    "model": "FILL IN",
+    "model": "DeepSeek-V4.1-Flash",
     "date": "2026-12-29",
     "adapted_benchmark_size": 217,
     "parity_benchmark_size": 18,

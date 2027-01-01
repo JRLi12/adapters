@@ -96,13 +96,13 @@ uv run python -m unittest discover -s tests
 
 | Agent | Model | Metric | Number of Runs | Dataset Size | Original Benchmark Performance | Harbor Adapter Performance |
 |---|---|---|---|---|---|---|
-| prefertripplan-agentic@2cc9995 | FILL IN | Final Pass Rate (incl. Preferences) | 3 | 18 tasks (8.3% of 217) | 50.00 ± 6.42 | 44.44 ± 3.21 |
-| prefertripplan-agentic@2cc9995 | FILL IN | Final Pass Rate | 3 | 18 tasks (8.3% of 217) | 50.00 ± 6.42 | 44.44 ± 3.21 |
-| prefertripplan-agentic@2cc9995 | FILL IN | Commonsense Constraint Macro Pass Rate | 3 | 18 tasks (8.3% of 217) | 50.00 ± 6.42 | 48.15 ± 4.90 |
-| prefertripplan-agentic@2cc9995 | FILL IN | Delivery Rate | 3 | 18 tasks (8.3% of 217) | 100.00 ± 0.00 | 100.00 ± 0.00 |
-| prefertripplan-agentic@2cc9995 | FILL IN | Commonsense Constraint Micro Pass Rate | 3 | 18 tasks (8.3% of 217) | 90.74 ± 0.46 | 90.97 ± 1.75 |
-| prefertripplan-agentic@2cc9995 | FILL IN | Hard Constraint Micro Pass Rate | 3 | 18 tasks (8.3% of 217) | 67.46 ± 1.59 | 61.90 ± 4.12 |
-| prefertripplan-agentic@2cc9995 | FILL IN | Preference Constraint Micro Pass Rate | 3 | 18 tasks (8.3% of 217) | 93.33 ± 3.33 | 93.33 ± 1.92 |
+| prefertripplan-agentic@2cc9995 | DeepSeek-V4.1-Flash | Final Pass Rate (incl. Preferences) | 3 | 18 tasks (8.3% of 217) | 50.00 ± 6.42 | 44.44 ± 3.21 |
+| prefertripplan-agentic@2cc9995 | DeepSeek-V4.1-Flash | Final Pass Rate | 3 | 18 tasks (8.3% of 217) | 50.00 ± 6.42 | 44.44 ± 3.21 |
+| prefertripplan-agentic@2cc9995 | DeepSeek-V4.1-Flash | Commonsense Constraint Macro Pass Rate | 3 | 18 tasks (8.3% of 217) | 50.00 ± 6.42 | 48.15 ± 4.90 |
+| prefertripplan-agentic@2cc9995 | DeepSeek-V4.1-Flash | Delivery Rate | 3 | 18 tasks (8.3% of 217) | 100.00 ± 0.00 | 100.00 ± 0.00 |
+| prefertripplan-agentic@2cc9995 | DeepSeek-V4.1-Flash | Commonsense Constraint Micro Pass Rate | 3 | 18 tasks (8.3% of 217) | 90.74 ± 0.46 | 90.97 ± 1.75 |
+| prefertripplan-agentic@2cc9995 | DeepSeek-V4.1-Flash | Hard Constraint Micro Pass Rate | 3 | 18 tasks (8.3% of 217) | 67.46 ± 1.59 | 61.90 ± 4.12 |
+| prefertripplan-agentic@2cc9995 | DeepSeek-V4.1-Flash | Preference Constraint Micro Pass Rate | 3 | 18 tasks (8.3% of 217) | 93.33 ± 3.33 | 93.33 ± 1.92 |
 | codex@0.180.0 | gpt-6.1-sol | Final Pass Rate (incl. Preferences) | 6 | 18 tasks (8.3% of 217) | 6.48 ± 0.93 | 5.56 ± 0.00 |
 | codex@0.180.0 | gpt-6.1-sol | Final Pass Rate | 6 | 18 tasks (8.3% of 217) | 6.48 ± 0.93 | 5.56 ± 0.00 |
 | codex@0.180.0 | gpt-6.1-sol | Commonsense Constraint Macro Pass Rate | 6 | 18 tasks (8.3% of 217) | 6.48 ± 0.93 | 5.56 ± 0.00 |
